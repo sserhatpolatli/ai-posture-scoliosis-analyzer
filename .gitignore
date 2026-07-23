@@ -1,0 +1,9 @@
+# Environments
+venv/
+
+# Executables
+*.exe
+
+# Python Cache
+__pycache__/
+*.pyc
